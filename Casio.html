@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ứng dụng máy tính</title>
+</head>
+<style>
+  table{
+    text-align: center;
+  }
+  button{
+    width: 80px;
+  }
+</style>
+<body>
+<h3>CASIO FX5700 ES PROMAX</h3>
+<form>
+    <table>
+      <tr>
+        <td colspan="2"><input type="number" id="num1"
+        placeholder="Nhập số thứ 1"></td>
+        <td colspan="2"><input type="number" id="num2"
+        placeholder="Nhập số thứ 2"></td>
+      </tr>
+      <tr>
+        <td><button type="button" onclick="Cong()">Cộng</button> </td>
+        <td><button type="button" onclick="Tru()">Trừ</button> </td>
+        <td><button type="button" onclick="Nhan()">Nhân</button> </td>
+        <td><button type="button" onclick="Chia()">Chia</button> </td>
+      </tr>
+      <tr>
+        <td id="ketQua">Kết quả:</td>
+      </tr>
+    </table>
+</form>
+</body>
+<script src="index.js"></script>
+</html>
